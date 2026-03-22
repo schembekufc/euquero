@@ -47,8 +47,6 @@ export default async function AdminPage() {
                     border: "1px solid var(--glass-border)",
                     transition: "transform 0.2s"
                   }}
-                  onMouseOver={(e) => e.currentTarget.style.transform = "translateY(-2px)"}
-                  onMouseOut={(e) => e.currentTarget.style.transform = "none"}
                 >
                   <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "1rem", flexWrap: "wrap", gap: "1rem" }}>
                     <div style={{ display: "flex", gap: "0.5rem", alignItems: "center" }}>
